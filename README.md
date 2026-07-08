@@ -6,7 +6,7 @@ A browser-based Rock Paper Scissors game built with vanilla JavaScript, HTML, an
 
 Watch a demo here!
 
-![Demo Video](https://github.com/user-attachments/assets/295f142b-67b3-4354-8f5c-7ac0ff966ed3)
+https://github.com/user-attachments/assets/295f142b-67b3-4354-8f5c-7ac0ff966ed3
 
 ## Features
 
